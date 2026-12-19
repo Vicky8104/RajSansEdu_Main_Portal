@@ -1,0 +1,101 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main-container{
+  min-height: 100vh;
+  background: #f4f7fb;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header{
+  background: #123b70;
+  color:white;
+  text-align: center;
+  padding: 25px 15px;
+}
+.header h1{
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+.header p{
+  font-size: 16px;
+}
+.content{
+  flex:1;
+  text-align: center;
+  padding:60px 20px;
+}
+.content h2{
+  color:#183b64;
+  font-size: 27px;
+}
+.subtitle{
+  color:#666;
+  margin-top: 10px;
+}
+.portal-container{
+  max-width: 850px;
+  margin:45px auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap:25px;
+}
+.portal-card{
+  background: white;
+  padding:35px 20px;
+  border-radius: 12px;
+  box-sizing: 0 4px 15px rgba(0,0,0,0.08);
+  border-top: 5px solid;
+
+}
+.portal-card.new{
+  border-color: #2878d0;
+}
+.portal-card.surplus{
+  border-color: #169b62;
+}
+.portal-icon{
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+.portal-card h3{
+  color: #183b64;
+  margin-bottom: 12px;
+}
+.portal-card p{
+  color: #666;
+  margin-bottom: 25px;
+}
+.portal-card button{
+  border:none;
+  padding:12px 25px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #2878d0;
+  font-size: 15px;
+}
+.surplus button{
+  background: #169b62;
+}
+.portal-card button:hover{
+  opacity: 0.85;
+}
+footer{
+  background: #123b70;
+  color:white;
+  text-align: center;
+  padding:18px;
+}
+@media (max-width:600px){
+  .portal-container{
+    grid-template-columns: 1fr;
+  }
+  .content{
+    padding: 40px 15px;
+  }
+}
