@@ -21,13 +21,13 @@ function App() {
         <p className="subtitle">कृपया अपनी Counseling का चयन करें।</p>
         <div className="portal-container">
           <div className="portal-card new">
-            <div className="portal-icon">🧑‍💼</div>
+            <div className="portal-icon"></div>
             <h3>New Appointment</h3>
             <p>नवीन नियुक्ति हेतु Counseling</p>
             <button onClick={openNewAppointment}>Select Portal</button>
           </div>
           <div className="portal-card surplus">
-            <div className="portal-icon">🧑‍💼🧑‍💼</div>
+            <div className="portal-icon"></div>
             <h3>Surplus Employees</h3>
             <p>अधिशेष कार्मिकों हेतु Counseling</p>
             <button onClick={openSurplus}>Select Portal</button>
