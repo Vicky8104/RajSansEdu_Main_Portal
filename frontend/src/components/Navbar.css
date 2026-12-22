@@ -1,0 +1,38 @@
+.navbar {
+  width: 100%;
+  margin: auto;
+  padding-bottom: 5px;
+  padding-top: 0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 70px;
+}
+.navbar-btn{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap:15px;
+}
+.nav-btn {
+  background: linear-gradient(135deg, #1565c0, #1976d2);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: inherit;
+  text-wrap: nowrap;
+}
+.nav-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 6px 15px rgba(25,118,210,.35);
+}
+
+.btn:active {
+  transform: scale(.98);
+}

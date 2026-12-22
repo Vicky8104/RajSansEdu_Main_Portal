@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import Navbar from "./Navbar";
 import "./Header.css";
 
 const members = [
@@ -57,7 +58,9 @@ function Header() {
         </div>
       </div>
       <div className="navbar-container">
-        <div className="nav-with-icon"></div>
+        <div className="nav-with-icon">
+          <Navbar />
+        </div>
         <div className="marquee">
           <div className="marquee-container">
             <div className="marquee-text">
